@@ -32,10 +32,12 @@ Developed a regression model using 3,168 observations across 153 galaxies, achie
 ### [Financial Portfolio Analysis & PCA](https://github.com/hamleypacheco/financial-portfolio-pca)
 Analyzed equity returns using covariance matrices, correlation analysis, and principal component analysis. The first two principal components explained 70.24% of total variance.
 
-### Edge-Aware Image Denoising
-Collaborated on an image restoration project using weighted graph Laplacians, sparse matrices, and iterative numerical solvers, reducing mean squared error by 77.2% in the best tested configuration.
+### [Edge-Aware Image Denoising](https://github.com/hamleypacheco/edge-aware-image-denoising)
 
-### Image Compression Using SVD
+Implemented the Gauss-Seidel iterative solver as part of a collaborative image denoising project using weighted graph Laplacians and sparse matrices. The project achieved a 77.2% reduction in mean squared error on a synthetic image and demonstrated 46% fewer iterations with Gauss-Seidel compared to Jacobi in a separate benchmark.
+
+### Image Compression Using SVD (in progress)
+
 Applied singular value decomposition to grayscale images to investigate the relationship between dimensionality reduction and reconstruction accuracy.
 
 ## Areas of Interest
